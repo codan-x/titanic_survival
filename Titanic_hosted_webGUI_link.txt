@@ -3,8 +3,7 @@ Matric Number: 22CG031925
 Machine Learning Algorithm Used: Random Forest Classifier
 Model Persistence Method Used: Joblib
 Live URL of Hosted Application: 
-GitHub Repository Link: https://github.com/tiseabiodun/Titanic-Project.git
-
+GitHub Repository Link: https://github.com/codan-x/titanic_survival
 ---
 Project Details:
 - Features Used: Pclass, Sex, Age, Fare, Embarked
