@@ -1,8 +1,8 @@
-Name: Abiodun Oluwatise
-Matric Number: 22CG031802
+Name: Olurin Daniel
+Matric Number: 22CG031925
 Machine Learning Algorithm Used: Random Forest Classifier
 Model Persistence Method Used: Joblib
-Live URL of Hosted Application: [Your deployed URL from Render/PythonAnywhere/etc.]
+Live URL of Hosted Application: 
 GitHub Repository Link: https://github.com/tiseabiodun/Titanic-Project.git
 
 ---
